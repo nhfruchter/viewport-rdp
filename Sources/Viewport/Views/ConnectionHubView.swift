@@ -10,6 +10,7 @@ struct ConnectionHubView: View {
     @State private var profiles: [ConnectionProfile] = []
     @State private var selectedProfileID: UUID?
     @State private var searchText = ""
+    @State private var hasLoadedInitialProfiles = false
 
     // Form fields
     @State private var name = ""
@@ -43,6 +44,7 @@ struct ConnectionHubView: View {
             applySelectedProfile(id: newValue)
         }
         .onChange(of: coordinator.newConnectionCounter) { _, _ in
+            _ = coordinator.consumePendingNewConnection()
             startNewConnection()
         }
     }
@@ -437,6 +439,15 @@ struct ConnectionHubView: View {
 private extension ConnectionHubView {
     func loadInitialProfiles() {
         profiles = profileStore.load()
+        if coordinator.consumePendingNewConnection() {
+            hasLoadedInitialProfiles = true
+            startNewConnection()
+            return
+        }
+        guard !hasLoadedInitialProfiles else {
+            return
+        }
+        hasLoadedInitialProfiles = true
         if selectedProfileID == nil, let first = profiles.first {
             selectedProfileID = first.id
         }

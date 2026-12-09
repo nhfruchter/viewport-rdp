@@ -8,13 +8,17 @@ public enum AppInfo {
     public static let helpURLString = "https://github.com/nhfruchter/viewport-rdp"
 }
 
+private enum AppWindowID {
+    static let connections = "connections"
+}
+
 @main
 struct ViewportApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     @StateObject private var coordinator = WindowCoordinator()
 
     var body: some Scene {
-        WindowGroup(AppInfo.name) {
+        Window(AppInfo.name, id: AppWindowID.connections) {
             ConnectionHubView()
                 .environmentObject(coordinator)
                 .frame(minWidth: 740, minHeight: 560)
@@ -23,12 +27,7 @@ struct ViewportApp: App {
         .defaultSize(width: 820, height: 620)
         .windowStyle(.titleBar)
         .commands {
-            CommandGroup(replacing: .newItem) {
-                Button("New Connection") {
-                    coordinator.requestNewConnection()
-                }
-                .keyboardShortcut("n", modifiers: .command)
-            }
+            NewConnectionCommands(coordinator: coordinator)
             SessionMenuCommands(center: coordinator.commandCenter)
             CommandGroup(replacing: .help) {
                 Button("\(AppInfo.name) Help") {
@@ -94,9 +93,19 @@ final class WindowCoordinator: ObservableObject {
 
     let commandCenter = SessionCommandCenter()
     private var windowControllers: [UUID: SessionWindowController] = [:]
+    private var pendingNewConnection = false
 
     func requestNewConnection() {
+        pendingNewConnection = true
         newConnectionCounter += 1
+    }
+
+    func consumePendingNewConnection() -> Bool {
+        guard pendingNewConnection else {
+            return false
+        }
+        pendingNewConnection = false
+        return true
     }
 
     @discardableResult
@@ -159,6 +168,21 @@ final class SessionCommandCenter: ObservableObject {
         }
         self.controller = nil
         snapshot = nil
+    }
+}
+
+private struct NewConnectionCommands: Commands {
+    @Environment(\.openWindow) private var openWindow
+    let coordinator: WindowCoordinator
+
+    var body: some Commands {
+        CommandGroup(replacing: .newItem) {
+            Button("New Connection") {
+                coordinator.requestNewConnection()
+                openWindow(id: AppWindowID.connections)
+            }
+            .keyboardShortcut("n", modifiers: .command)
+        }
     }
 }
 
