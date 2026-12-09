@@ -1,6 +1,6 @@
-# SimpleRDP
+# Viewport
 
-SimpleRDP is a lightweight macOS Remote Desktop (RDP) client built with SwiftUI and AppKit. It's built on [RDPKit](https://github.com/steelbrain/RDPKit), a pure-Swift RDP client library for Apple platforms created by [SteelBrain](https://github.com/steelbrain).
+Viewport is a lightweight macOS Remote Desktop (RDP) client built with SwiftUI and AppKit. It's built on [RDPKit](https://github.com/steelbrain/RDPKit), a pure-Swift RDP client library for Apple platforms created by [SteelBrain](https://github.com/steelbrain).
 
 ## Features
 
@@ -26,19 +26,19 @@ Place this repository next to a local checkout of `RDPKit`:
 ```sh
 parent-folder/
 ├── RDPKit/
-└── SimpleRDP/
+└── viewport-rdp/
 ```
 
 Open the Xcode project to build and run the macOS app bundle:
 
 ```sh
-open SimpleRDP.xcodeproj
+open Viewport.xcodeproj
 ```
 
 You can also build and run directly with Swift Package Manager:
 
 ```sh
-swift run SimpleRDP
+swift run Viewport
 ```
 
 ## Development

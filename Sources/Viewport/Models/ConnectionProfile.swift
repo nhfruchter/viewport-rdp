@@ -199,7 +199,7 @@ public struct ConnectionDraft: Equatable, Sendable {
 
 public struct ConnectionProfileStore: @unchecked Sendable {
     private let defaults: UserDefaults
-    private let storageKey = "simple-rdp.profiles.v1"
+    private let storageKey = "viewport.profiles.v1"
 
     public init(defaults: UserDefaults = .standard) {
         self.defaults = defaults

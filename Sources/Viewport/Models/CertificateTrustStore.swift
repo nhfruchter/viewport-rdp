@@ -5,7 +5,7 @@ import RDPKit
 /// `RDPTrustedServerCertificates` trust-on-first-use and key-change evaluation.
 public struct CertificateTrustStore: @unchecked Sendable {
     private let defaults: UserDefaults
-    private let storageKey = "simple-rdp.trusted-certificates.v1"
+    private let storageKey = "viewport.trusted-certificates.v1"
 
     public init(defaults: UserDefaults = .standard) {
         self.defaults = defaults

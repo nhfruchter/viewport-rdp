@@ -6,7 +6,7 @@ included:
 excluded:
   - .build
   - .derivedData
-  - SimpleRDP.xcodeproj
+  - Viewport.xcodeproj
 
 opt_in_rules:
   - contains_over_filter_count

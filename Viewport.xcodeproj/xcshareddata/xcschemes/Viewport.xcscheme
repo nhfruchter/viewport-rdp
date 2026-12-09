@@ -15,10 +15,10 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "6CD3EAAE289488E8BFAE8EAC"
-               BuildableName = "SimpleRDP.app"
-               BlueprintName = "SimpleRDP"
-               ReferencedContainer = "container:SimpleRDP.xcodeproj">
+               BlueprintIdentifier = "00C1D238A001D5F57F033884"
+               BuildableName = "Viewport.app"
+               BlueprintName = "Viewport"
+               ReferencedContainer = "container:Viewport.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
          <BuildActionEntry
@@ -29,10 +29,10 @@
             buildForAnalyzing = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "E179D0B3E0DD20B2B0C9F18B"
-               BuildableName = "SimpleRDPTests.xctest"
-               BlueprintName = "SimpleRDPTests"
-               ReferencedContainer = "container:SimpleRDP.xcodeproj">
+               BlueprintIdentifier = "6F04258F533250C871D11408"
+               BuildableName = "ViewportTests.xctest"
+               BlueprintName = "ViewportTests"
+               ReferencedContainer = "container:Viewport.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -46,10 +46,10 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "6CD3EAAE289488E8BFAE8EAC"
-            BuildableName = "SimpleRDP.app"
-            BlueprintName = "SimpleRDP"
-            ReferencedContainer = "container:SimpleRDP.xcodeproj">
+            BlueprintIdentifier = "00C1D238A001D5F57F033884"
+            BuildableName = "Viewport.app"
+            BlueprintName = "Viewport"
+            ReferencedContainer = "container:Viewport.xcodeproj">
          </BuildableReference>
       </MacroExpansion>
       <Testables>
@@ -58,10 +58,10 @@
             parallelizable = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "E179D0B3E0DD20B2B0C9F18B"
-               BuildableName = "SimpleRDPTests.xctest"
-               BlueprintName = "SimpleRDPTests"
-               ReferencedContainer = "container:SimpleRDP.xcodeproj">
+               BlueprintIdentifier = "6F04258F533250C871D11408"
+               BuildableName = "ViewportTests.xctest"
+               BlueprintName = "ViewportTests"
+               ReferencedContainer = "container:Viewport.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -82,10 +82,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "6CD3EAAE289488E8BFAE8EAC"
-            BuildableName = "SimpleRDP.app"
-            BlueprintName = "SimpleRDP"
-            ReferencedContainer = "container:SimpleRDP.xcodeproj">
+            BlueprintIdentifier = "00C1D238A001D5F57F033884"
+            BuildableName = "Viewport.app"
+            BlueprintName = "Viewport"
+            ReferencedContainer = "container:Viewport.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <CommandLineArguments>
@@ -101,10 +101,10 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "6CD3EAAE289488E8BFAE8EAC"
-            BuildableName = "SimpleRDP.app"
-            BlueprintName = "SimpleRDP"
-            ReferencedContainer = "container:SimpleRDP.xcodeproj">
+            BlueprintIdentifier = "00C1D238A001D5F57F033884"
+            BuildableName = "Viewport.app"
+            BlueprintName = "Viewport"
+            ReferencedContainer = "container:Viewport.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
       <CommandLineArguments>

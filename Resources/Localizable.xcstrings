@@ -4,6 +4,9 @@
     "%@ Copy" : {
       "comment" : "Default name when duplicating a saved connection profile"
     },
+    "%@ Help" : {
+
+    },
     "%@ This happened before the desktop appeared." : {
 
     },
@@ -161,12 +164,6 @@
     "Mac Keyboard Layout: On" : {
 
     },
-    "macOS blocked the connection (local firewall or network filter)." : {
-
-    },
-    "macOS doesn't trust the certificate from %@. No credentials have been sent." : {
-
-    },
     "Name" : {
 
     },
@@ -179,10 +176,10 @@
     "No Matches" : {
 
     },
-    "No network route to the server. Check your Wi-Fi, Ethernet, or VPN connection." : {
+    "No Saved Connections" : {
 
     },
-    "No Saved Connections" : {
+    "No network route to the server. Check your Wi-Fi, Ethernet, or VPN connection." : {
 
     },
     "No server certificate is available yet." : {
@@ -200,10 +197,10 @@
     "Password" : {
 
     },
-    "Play remote audio" : {
+    "Play Remote Audio" : {
 
     },
-    "Play Remote Audio" : {
+    "Play remote audio" : {
 
     },
     "Port" : {
@@ -228,6 +225,9 @@
 
     },
     "Replace Trust & Connect" : {
+
+    },
+    "SHA-256 Fingerprint" : {
 
     },
     "Save Changes" : {
@@ -275,13 +275,10 @@
     "Setting up your remote desktop…" : {
 
     },
-    "SHA-256 Fingerprint" : {
+    "Share Clipboard" : {
 
     },
     "Share clipboard" : {
-
-    },
-    "Share Clipboard" : {
 
     },
     "Show password" : {
@@ -434,10 +431,10 @@
     "Untrusted Server Certificate" : {
 
     },
-    "Use Mac keyboard layout" : {
+    "Use Mac Keyboard Layout" : {
 
     },
-    "Use Mac Keyboard Layout" : {
+    "Use Mac keyboard layout" : {
 
     },
     "Username" : {
@@ -456,6 +453,12 @@
 
     },
     "Your password must be changed before signing in." : {
+
+    },
+    "macOS blocked the connection (local firewall or network filter)." : {
+
+    },
+    "macOS doesn't trust the certificate from %@. No credentials have been sent." : {
 
     }
   },

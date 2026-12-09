@@ -1,7 +1,7 @@
-name: SimpleRDP
+name: Viewport
 
 options:
-  bundleIdPrefix: com.simplerdp
+  bundleIdPrefix: com.nhfruchter.viewport
   deploymentTarget:
     macOS: "14.0"
 
@@ -16,11 +16,11 @@ settings:
     MACOSX_DEPLOYMENT_TARGET: "14.0"
 
 targets:
-  SimpleRDP:
+  Viewport:
     type: application
     platform: macOS
     sources:
-      - path: Sources/SimpleRDP
+      - path: Sources/Viewport
       - path: Resources
     dependencies:
       - package: RDPKit
@@ -29,11 +29,11 @@ targets:
         product: RDPKitAppKit
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.simplerdp.app
+        PRODUCT_BUNDLE_IDENTIFIER: com.nhfruchter.viewport
         GENERATE_INFOPLIST_FILE: YES
-        INFOPLIST_KEY_CFBundleDisplayName: SimpleRDP
+        INFOPLIST_KEY_CFBundleDisplayName: Viewport
         INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
-        INFOPLIST_KEY_NSLocalNetworkUsageDescription: SimpleRDP connects to Remote Desktop servers on your local network.
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: Viewport connects to Remote Desktop servers on your local network.
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
         ENABLE_APP_SANDBOX: NO
@@ -60,32 +60,32 @@ targets:
             echo "warning: SwiftLint not installed; install with 'brew install swiftlint'"
           fi
 
-  SimpleRDPTests:
+  ViewportTests:
     type: bundle.unit-test
     platform: macOS
     sources:
-      - path: Tests/SimpleRDPTests
+      - path: Tests/ViewportTests
     dependencies:
-      - target: SimpleRDP
+      - target: Viewport
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.simplerdp.tests
+        PRODUCT_BUNDLE_IDENTIFIER: com.nhfruchter.viewport.tests
         GENERATE_INFOPLIST_FILE: YES
         CODE_SIGN_STYLE: Automatic
         CODE_SIGN_IDENTITY: "-"
 
 schemes:
-  SimpleRDP:
+  Viewport:
     build:
       targets:
-        SimpleRDP: all
-        SimpleRDPTests: [test]
+        Viewport: all
+        ViewportTests: [test]
     run:
       config: Debug
     test:
       config: Debug
       targets:
-        - SimpleRDPTests
+        - ViewportTests
     profile:
       config: Release
     archive:

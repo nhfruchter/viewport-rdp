@@ -1,11 +1,11 @@
 import Foundation
 import RDPKit
-@testable import SimpleRDP
+@testable import Viewport
 import XCTest
 
-final class SimpleRDPTests: XCTestCase {
+final class ViewportTests: XCTestCase {
     private func makeIsolatedDefaults() throws -> (UserDefaults, String) {
-        let suiteName = "com.simplerdp.tests.\(UUID().uuidString)"
+        let suiteName = "com.nhfruchter.viewport.tests.\(UUID().uuidString)"
         let defaults = try XCTUnwrap(UserDefaults(suiteName: suiteName))
         defaults.removePersistentDomain(forName: suiteName)
         return (defaults, suiteName)

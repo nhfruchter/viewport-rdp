@@ -3,8 +3,8 @@ import RDPKit
 import Security
 
 public struct KeychainStore: Sendable {
-    private let credentialService = "com.simplerdp.credentials"
-    private let licenseService = "com.simplerdp.client-licenses"
+    private let credentialService = "com.nhfruchter.viewport.credentials"
+    private let licenseService = "com.nhfruchter.viewport.client-licenses"
 
     public init() {}
 

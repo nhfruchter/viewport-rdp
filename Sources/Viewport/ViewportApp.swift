@@ -4,11 +4,12 @@ import RDPKitAppKit
 import SwiftUI
 
 public enum AppInfo {
-    public static let name = "SimpleRDP"
+    public static let name = "Viewport"
+    public static let helpURLString = "https://github.com/nhfruchter/viewport-rdp"
 }
 
 @main
-struct SimpleRDPApp: App {
+struct ViewportApp: App {
     @NSApplicationDelegateAdaptor(AppDelegate.self) private var appDelegate
     @StateObject private var coordinator = WindowCoordinator()
 
@@ -29,6 +30,14 @@ struct SimpleRDPApp: App {
                 .keyboardShortcut("n", modifiers: .command)
             }
             SessionMenuCommands(center: coordinator.commandCenter)
+            CommandGroup(replacing: .help) {
+                Button("\(AppInfo.name) Help") {
+                    if let url = URL(string: AppInfo.helpURLString) {
+                        NSWorkspace.shared.open(url)
+                    }
+                }
+                .keyboardShortcut("?", modifiers: .command)
+            }
         }
     }
 }

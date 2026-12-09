@@ -3,14 +3,14 @@
 import PackageDescription
 
 let package = Package(
-    name: "SimpleRDP",
+    name: "Viewport",
     platforms: [
         .macOS(.v14)
     ],
     products: [
         .executable(
-            name: "SimpleRDP",
-            targets: ["SimpleRDP"]
+            name: "Viewport",
+            targets: ["Viewport"]
         )
     ],
     dependencies: [
@@ -18,16 +18,16 @@ let package = Package(
     ],
     targets: [
         .executableTarget(
-            name: "SimpleRDP",
+            name: "Viewport",
             dependencies: [
                 .product(name: "RDPKit", package: "RDPKit"),
                 .product(name: "RDPKitAppKit", package: "RDPKit")
             ]
         ),
         .testTarget(
-            name: "SimpleRDPTests",
+            name: "ViewportTests",
             dependencies: [
-                "SimpleRDP",
+                "Viewport",
                 .product(name: "RDPKit", package: "RDPKit")
             ]
         )
