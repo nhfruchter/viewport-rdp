@@ -7,7 +7,8 @@ options:
 
 packages:
   RDPKit:
-    path: ../RDPKit
+    url: https://github.com/steelbrain/RDPKit.git
+    branch: main
 
 settings:
   base:

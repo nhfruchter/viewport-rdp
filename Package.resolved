@@ -1,6 +1,15 @@
 {
-  "originHash" : "425ea64b61dbdaa3b55b2e9538f36ba3c90b618a41edc8b7cd8d7ed0dd1794f0",
+  "originHash" : "066d1df6bfcf7e0983b9a995c632c5f1b16d64cd8f0005ee4f68b493bff3de12",
   "pins" : [
+    {
+      "identity" : "rdpkit",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/steelbrain/RDPKit.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "b3ea209b59b57866ae4bb2f8f2b1865c130ee000"
+      }
+    },
     {
       "identity" : "swift-atomics",
       "kind" : "remoteSourceControl",

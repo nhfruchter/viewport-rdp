@@ -14,7 +14,7 @@ let package = Package(
         )
     ],
     dependencies: [
-        .package(name: "RDPKit", path: "../RDPKit")
+        .package(url: "https://github.com/steelbrain/RDPKit.git", branch: "main")
     ],
     targets: [
         .executableTarget(

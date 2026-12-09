@@ -35,7 +35,6 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		0426A975C319D014F508EA78 /* RDPKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = RDPKit; path = ../RDPKit; sourceTree = SOURCE_ROOT; };
 		05273DB429220BCACD67BCB3 /* Viewport.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Viewport.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1DBF5D7ADCEF30307B54A34F /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		3041AC881372FCB33533C6AA /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -69,7 +68,6 @@
 		3742F791FE66D93DDBD3D76B = {
 			isa = PBXGroup;
 			children = (
-				BB9C6244D726A4DCDDEB977E /* Packages */,
 				A6F24E0BC8D10F2C61662CD0 /* Resources */,
 				3DC07D5940B0F05B34252D83 /* Viewport */,
 				829C3477FD0294AB0443CCFE /* ViewportTests */,
@@ -123,14 +121,6 @@
 				1DBF5D7ADCEF30307B54A34F /* Localizable.xcstrings */,
 			);
 			path = Resources;
-			sourceTree = "<group>";
-		};
-		BB9C6244D726A4DCDDEB977E /* Packages */ = {
-			isa = PBXGroup;
-			children = (
-				0426A975C319D014F508EA78 /* RDPKit */,
-			);
-			name = Packages;
 			sourceTree = "<group>";
 		};
 		CC57DFE9B45A288F4C6A4135 /* Views */ = {
@@ -224,7 +214,7 @@
 			mainGroup = 3742F791FE66D93DDBD3D76B;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				D6F20E6C8AE616FDDE8779A0 /* XCLocalSwiftPackageReference "../RDPKit" */,
+				8E200570D79DE9E71E156581 /* XCRemoteSwiftPackageReference "RDPKit" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 9FB40127AE26631C3FAD8691 /* Products */;
@@ -554,20 +544,26 @@
 		};
 /* End XCConfigurationList section */
 
-/* Begin XCLocalSwiftPackageReference section */
-		D6F20E6C8AE616FDDE8779A0 /* XCLocalSwiftPackageReference "../RDPKit" */ = {
-			isa = XCLocalSwiftPackageReference;
-			relativePath = ../RDPKit;
+/* Begin XCRemoteSwiftPackageReference section */
+		8E200570D79DE9E71E156581 /* XCRemoteSwiftPackageReference "RDPKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/steelbrain/RDPKit.git";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
 		};
-/* End XCLocalSwiftPackageReference section */
+/* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
 		76CF718388B8763AD127F0BD /* RDPKit */ = {
 			isa = XCSwiftPackageProductDependency;
+			package = 8E200570D79DE9E71E156581 /* XCRemoteSwiftPackageReference "RDPKit" */;
 			productName = RDPKit;
 		};
 		BF6583C0717A2F9420BDC884 /* RDPKitAppKit */ = {
 			isa = XCSwiftPackageProductDependency;
+			package = 8E200570D79DE9E71E156581 /* XCRemoteSwiftPackageReference "RDPKit" */;
 			productName = RDPKitAppKit;
 		};
 /* End XCSwiftPackageProductDependency section */

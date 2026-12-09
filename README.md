@@ -16,20 +16,11 @@ The app is stripped down (on purpose!) and doesn't provide an exhaustive set of 
 
 - macOS 14.0 or later
 - Xcode 16 or later (Swift 6.0)
-- A local checkout of [RDPKit](https://github.com/steelbrain/RDPKit) in a sibling directory (`../RDPKit`)
 - Optional: [XcodeGen](https://github.com/yonaskolb/XcodeGen) to regenerate the Xcode project from `project.yml`, and [SwiftLint](https://github.com/realm/SwiftLint) for linting
 
 ## Getting Started
 
-Place this repository next to a local checkout of `RDPKit`:
-
-```sh
-parent-folder/
-├── RDPKit/
-└── viewport-rdp/
-```
-
-Open the Xcode project to build and run the macOS app bundle:
+Open the Xcode project to build and run the macOS app bundle (Swift Package Manager fetches `RDPKit` automatically):
 
 ```sh
 open Viewport.xcodeproj
