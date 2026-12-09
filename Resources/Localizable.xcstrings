@@ -1,0 +1,463 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ Copy" : {
+      "comment" : "Default name when duplicating a saved connection profile"
+    },
+    "%@ This happened before the desktop appeared." : {
+
+    },
+    "%@ uses an older authentication protocol with a security vulnerability. No credentials have been sent. Connect only if you trust this network." : {
+
+    },
+    "Accept this certificate for this session without saving it" : {
+
+    },
+    "Accept untrusted certificates" : {
+
+    },
+    "Accepts untrusted certificates" : {
+
+    },
+    "Access was denied for this account." : {
+
+    },
+    "Account restrictions prevent remote sign-in. Blank passwords are often blocked by the server." : {
+
+    },
+    "An administrator ended the session, or the server is restarting or shutting down." : {
+
+    },
+    "An internal client error occurred." : {
+
+    },
+    "Another connection took over this session." : {
+
+    },
+    "Cancel" : {
+
+    },
+    "Certificate Details" : {
+
+    },
+    "Certificate Review" : {
+
+    },
+    "Check that your username, domain, and password are valid and not too long." : {
+
+    },
+    "Clipboard Sharing: Off" : {
+
+    },
+    "Clipboard Sharing: On" : {
+
+    },
+    "Close" : {
+
+    },
+    "Connect" : {
+
+    },
+    "Connect Anyway" : {
+
+    },
+    "Connect Once" : {
+
+    },
+    "Connected" : {
+
+    },
+    "Connected · %u×%u" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Connected · %1$u×%2$u"
+          }
+        }
+      }
+    },
+    "Connecting" : {
+
+    },
+    "Connecting to %@" : {
+
+    },
+    "Connection Failed" : {
+
+    },
+    "Connection refused. Verify that Remote Desktop is enabled on the server and the port is correct." : {
+
+    },
+    "Copied" : {
+
+    },
+    "Copy" : {
+
+    },
+    "Copy Fingerprint" : {
+
+    },
+    "Could not connect to the server." : {
+
+    },
+    "Could not display the remote desktop in time." : {
+
+    },
+    "Could not establish a secure (TLS) connection to the server." : {
+
+    },
+    "Could not render the remote desktop." : {
+
+    },
+    "Could not resolve the server hostname. Check the host address and your network connection." : {
+
+    },
+    "Credentials" : {
+
+    },
+    "Delete" : {
+
+    },
+    "Disconnect" : {
+
+    },
+    "Disconnected" : {
+
+    },
+    "Domain" : {
+
+    },
+    "Duplicate" : {
+
+    },
+    "Enter a host to connect" : {
+
+    },
+    "Enter a server address to connect" : {
+
+    },
+    "Hide password" : {
+
+    },
+    "Host" : {
+
+    },
+    "Hostname, IP, or host:port" : {
+
+    },
+    "Incorrect username or password." : {
+
+    },
+    "Invalid Connection Settings" : {
+
+    },
+    "Keychain returned status %d." : {
+
+    },
+    "Mac Keyboard Layout: Off" : {
+
+    },
+    "Mac Keyboard Layout: On" : {
+
+    },
+    "macOS blocked the connection (local firewall or network filter)." : {
+
+    },
+    "macOS doesn't trust the certificate from %@. No credentials have been sent." : {
+
+    },
+    "Name" : {
+
+    },
+    "New Connection" : {
+
+    },
+    "New Connection (⌘N)" : {
+
+    },
+    "No Matches" : {
+
+    },
+    "No network route to the server. Check your Wi-Fi, Ethernet, or VPN connection." : {
+
+    },
+    "No Saved Connections" : {
+
+    },
+    "No server certificate is available yet." : {
+
+    },
+    "Optional" : {
+
+    },
+    "Optional (e.g. Home Lab)" : {
+
+    },
+    "Outdated Authentication Protocol" : {
+
+    },
+    "Password" : {
+
+    },
+    "Play remote audio" : {
+
+    },
+    "Play Remote Audio" : {
+
+    },
+    "Port" : {
+
+    },
+    "Press ⌘↩ to connect" : {
+
+    },
+    "Reconnect" : {
+
+    },
+    "Reconnect (⌘R)" : {
+
+    },
+    "Remote Audio: Off" : {
+
+    },
+    "Remote Audio: On" : {
+
+    },
+    "Remove Trust" : {
+
+    },
+    "Replace Trust & Connect" : {
+
+    },
+    "Save Changes" : {
+
+    },
+    "Save Connection" : {
+
+    },
+    "Save password in Keychain" : {
+
+    },
+    "Saved" : {
+
+    },
+    "Saved hosts appear here for one-click access." : {
+
+    },
+    "Saved in your macOS Keychain after signing in." : {
+
+    },
+    "Search connections" : {
+
+    },
+    "Security & Experience" : {
+
+    },
+    "Security Confirmation" : {
+
+    },
+    "Server" : {
+
+    },
+    "Server Certificate" : {
+
+    },
+    "Server Certificate Changed" : {
+
+    },
+    "Session" : {
+
+    },
+    "Session Ended" : {
+
+    },
+    "Setting up your remote desktop…" : {
+
+    },
+    "SHA-256 Fingerprint" : {
+
+    },
+    "Share clipboard" : {
+
+    },
+    "Share Clipboard" : {
+
+    },
+    "Show password" : {
+
+    },
+    "Sign In" : {
+
+    },
+    "Sign In Required" : {
+
+    },
+    "Sign-in is not allowed at this time." : {
+
+    },
+    "Sign-in is not allowed from this computer." : {
+
+    },
+    "Sign-in was refused by the server." : {
+
+    },
+    "Skip warnings for self-signed or unverified servers." : {
+
+    },
+    "Stored Keychain data is not valid." : {
+
+    },
+    "The certificate for %@ is different from the one you previously trusted. No credentials have been sent." : {
+
+    },
+    "The connection failed at %@." : {
+
+    },
+    "The connection timed out waiting for the server." : {
+
+    },
+    "The connection to the server was lost." : {
+
+    },
+    "The redirected server refused sign-in." : {
+
+    },
+    "The remote session was signed out or disconnected." : {
+
+    },
+    "The server closed the connection after sign-in. Verify your username and password." : {
+
+    },
+    "The server closed the connection." : {
+
+    },
+    "The server could not issue a Remote Desktop license for this connection." : {
+
+    },
+    "The server could not license this session." : {
+
+    },
+    "The server denied access for this session." : {
+
+    },
+    "The server did not provide a TLS certificate." : {
+
+    },
+    "The server did not reply as a Remote Desktop server. Check the hostname and port." : {
+
+    },
+    "The server didn't send a desktop image in time." : {
+
+    },
+    "The server ended the session." : {
+
+    },
+    "The server is unreachable. If it is on your local network, allow Local Network access in System Settings › Privacy & Security › Local Network." : {
+
+    },
+    "The server redirected your session to %@, which could not be reached." : {
+
+    },
+    "The server redirected your session to %@, which could not be resolved." : {
+
+    },
+    "The server refused the security protocols offered." : {
+
+    },
+    "The server requires a client certificate, which %@ doesn't support." : {
+
+    },
+    "The server requires you to enter your credentials again." : {
+
+    },
+    "The server sent an unexpected response and the connection was closed." : {
+
+    },
+    "The server stopped responding while connecting. It may be at its session limit or blocked by a firewall." : {
+
+    },
+    "The server uses an older authentication protocol with a security vulnerability, which requires confirmation." : {
+
+    },
+    "The server's certificate does not allow the required TLS key exchange." : {
+
+    },
+    "The session ended before the desktop appeared." : {
+
+    },
+    "The session ended due to a protocol error." : {
+
+    },
+    "The session ended due to a server error." : {
+
+    },
+    "The session reached the server's idle or time limit." : {
+
+    },
+    "This account has expired." : {
+
+    },
+    "This account is disabled." : {
+
+    },
+    "This account is locked out. Try again later or contact an administrator." : {
+
+    },
+    "This account is not permitted to sign in remotely." : {
+
+    },
+    "This server requires you to sign in before connecting. Enter your username and password." : {
+
+    },
+    "This server uses legacy RDP security without TLS encryption, which %@ doesn't support." : {
+
+    },
+    "Timed out connecting to the server. Check the hostname, port, and firewall rules." : {
+
+    },
+    "Trust & Connect" : {
+
+    },
+    "Trusted in %@" : {
+
+    },
+    "Try a different name, host, or username." : {
+
+    },
+    "Type using your Mac's keyboard layout instead of the remote server's." : {
+
+    },
+    "Untrusted Certificate (Accepted)" : {
+
+    },
+    "Untrusted Server Certificate" : {
+
+    },
+    "Use Mac keyboard layout" : {
+
+    },
+    "Use Mac Keyboard Layout" : {
+
+    },
+    "Username" : {
+
+    },
+    "Username or DOMAIN\\user" : {
+
+    },
+    "Verified by macOS" : {
+
+    },
+    "You disconnected from the remote session." : {
+
+    },
+    "Your password has expired and must be changed before signing in." : {
+
+    },
+    "Your password must be changed before signing in." : {
+
+    }
+  },
+  "version" : "1.1"
+}

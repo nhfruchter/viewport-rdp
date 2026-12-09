@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Xcode
+.derivedData/
+DerivedData/
+build/
+xcuserdata/
+*.xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.xcresult
+
+# Editors & Linters
+*.swp
+*.swo
+.swiftlint.cache
